@@ -1,0 +1,19 @@
+.delivery-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  background: white;
+  border-radius: 8px;
+  color: #7f8c8d;
+}
+
+@media (max-width: 768px) {
+  .delivery-list {
+    grid-template-columns: 1fr;
+  }
+}
